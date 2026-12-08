@@ -12,8 +12,8 @@ PAGES = [
     ROOT / "thank-you" / "index.html",
 ]
 ADDRESS = "al. Jana Pawła II 80/4, 00-175 Warszawa, Polska"
-GENERAL_EMAIL = "rekrutacja@zdalnystart.pl"
-PRIVACY_EMAIL = "rodo@zdalnystart.pl"
+GENERAL_EMAIL = "rekrutacja@alignnimb.com"
+PRIVACY_EMAIL = "rodo@alignnimb.com"
 
 
 class ReferenceParser(HTMLParser):
@@ -233,7 +233,7 @@ class SiteContractTests(unittest.TestCase):
         self.assertIn(site_script, readme)
         self.assertLess(readme.index(config), readme.index(site_script))
         self.assertIn("qualified Polish counsel", readme)
-        self.assertIn("Confirm that `zdalnystart.pl` is controlled", readme)
+        self.assertIn("Confirm that `alignnimb.com` is controlled", readme)
 
 
 if __name__ == "__main__":

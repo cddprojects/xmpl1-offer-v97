@@ -1,4 +1,4 @@
-# ZdalnyStart
+# AlignNimb
 
 ## Local preview
 
@@ -23,13 +23,13 @@ For example, place the configuration script before the site script:
 <script src="assets/js/site.js" defer></script>
 ```
 
-Configure the provider to redirect successful submissions to the full deployed Thank You URL, including any hosting subpath (for example, `https://example.com/zdalnystart/thank-you/`). The site does not perform a local success redirect.
+Configure the provider to redirect successful submissions to the full deployed Thank You URL, including any hosting subpath (for example, `https://example.com/alignnimb/thank-you/`). The site does not perform a local success redirect.
 
 ## Pre-launch legal review
 
 Before launch, have qualified Polish counsel review the Privacy Policy and Terms of Use for the deployed service, its actual providers, and its recruitment process. Keep this recommendation in project documentation rather than displaying a draft warning to visitors.
 
-Confirm that `zdalnystart.pl` is controlled by the operator and that the `rekrutacja@zdalnystart.pl` and `rodo@zdalnystart.pl` mailboxes are active before publishing the site.
+Confirm that `alignnimb.com` is controlled by the operator and that the `rekrutacja@alignnimb.com` and `rodo@alignnimb.com` mailboxes are active before publishing the site.
 
 ## Tests
 
